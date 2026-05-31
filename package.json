@@ -1,0 +1,15 @@
+{
+  "name": "employment-decision-record-audit-stream-reference",
+  "version": "0.1.0",
+  "description": "AGPL-3.0 reference implementation of the HR Tech audit-stream. Runs the MomentumHR × VendorE HireAssess v2.x canonical trajectory end-to-end. 2 orthogonal invariants: human-hiring-decision-required on adverse hiring recommendations + NYC LL 144 candidate-notice required on every AI-screened NYC candidate (independent of human-in-loop — this is the only Suite audit-stream with two truly orthogonal candidate-protection invariants).",
+  "type": "module",
+  "main": "src/cli.mjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "node src/cli.mjs"
+  },
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/mizcausevic-dev/employment-decision-record-audit-stream-reference",
+  "repository": { "type": "git", "url": "git+https://github.com/mizcausevic-dev/employment-decision-record-audit-stream-reference.git" },
+  "keywords": ["hrtech", "audit-stream", "reference-implementation", "eeoc", "nyc-ll-144", "title-vii", "kinetic-gain-protocol-suite"]
+}
